@@ -5,14 +5,14 @@ I've collected a few bootstap scripts along the way.
 ## Install Apache on Linux AMI, Create Index, and S3 Bucket
 Note: Requires that the instance be granted a S3_admin type role
 #!/bin/bash
-`yum update -y`
-`yum install httpd -y`
-`service httpd start`
-`chkconfig httpd on`
-`cd /var/www/html`
-`echo "<html><h1>Hello Cloud Gurus Welcome To My Webpage</h1></html>" > index.html`
-`aws s3 mb s3://YOURBUCKETNAMEHERE`
-`aws s3 cp index.html s3://YOURBUCKETNAMEHERE`
+`yum update -y
+yum install httpd -y
+service httpd start
+chkconfig httpd on
+cd /var/www/html
+echo "<html><h1>Hello Cloud Gurus Welcome To My Webpage</h1></html>" > index.html
+aws s3 mb s3://YOURBUCKETNAMEHERE
+aws s3 cp index.html s3://YOURBUCKETNAMEHERE`
 
 ## Install Apache, Install Older WordPress for Linux AMI
 Note: Installing a much older version of WordPress is not the best idea. This Bootscrip script was created because the Limux AMI yum update would not let users install php72.
